@@ -1,0 +1,10 @@
+{
+  "description": "Connects farmers, buyers, and lenders in a seamless agricultural marketplace, enabling efficient transactions, loan management, and communication.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
